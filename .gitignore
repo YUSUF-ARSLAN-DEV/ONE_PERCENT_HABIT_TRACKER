@@ -208,3 +208,4 @@ __marimo__/
 
 # Important confidential info 
 .env
+__pycache__ 

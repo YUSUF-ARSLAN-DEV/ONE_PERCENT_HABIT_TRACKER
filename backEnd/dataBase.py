@@ -8,7 +8,7 @@ load_dotenv() # loads all .env variables
 DATA_BASE_URL = os.getenv("DATA_BASE_URL") 
 
 # an engine contains the URL 
-engine = create_engine(DATA_BASE_URL )
+engine = create_engine(DATA_BASE_URL , connect_args = {"sslmode":"require"} )
 
 # A session is binded to an engine 
 
